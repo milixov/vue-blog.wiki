@@ -2,9 +2,9 @@
 Display article's author summary profile
 
 ## Props
-* image: `String`,
-* title: `String`,
-* subtitle: `String`,
+* image: `String`
+* title: `String`
+* subtitle: `String`
 * desc: `String`
 
 ## Preview
